@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5 (Python 3.14.8 on win32)" generated="2026-10-21T18:00:46.323798" rpa="false" schemaversion="5">
+<suite id="s1" name="Testcases logout" source="C:\Users\saina\Downloads\testing\logout\Testcases\Testcases_logout.robot">
+<test id="s1-t1" name="Login With Valid Credentials" line="7">
+<kw name="Testing The Website For The Logout Is Successful" owner="Keywords_logout">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-10-21T18:00:46.850455" level="INFO">Opening browser 'Chrome' to base url 'https://practicetestautomation.com/practice-test-login/'.</msg>
+<arg>${URL}</arg>
+<arg>Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-10-21T18:00:46.849854" elapsed="5.171718"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-10-21T18:00:52.022383" elapsed="0.038856"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-10-21T18:00:52.061751" elapsed="0.053965"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-10-21T18:00:52.117940" level="INFO">Typing text 'student' into text field 'xpath=//input[@id='username']'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>${VALID_USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-10-21T18:00:52.116732" elapsed="0.174579"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${PASSWORD_FIELD}</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-10-21T18:00:52.291848" elapsed="0.020445"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-10-21T18:00:52.314209" level="INFO">Typing password into text field 'xpath=//input[@id='password']'.</msg>
+<msg time="2026-10-21T18:00:52.365642" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${VALID_PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-10-21T18:00:52.313068" elapsed="0.125170"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-10-21T18:00:52.439913" level="INFO">Clicking element 'xpath=//button[@id='submit']'.</msg>
+<arg>${SUBMIT}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-10-21T18:00:52.438990" elapsed="1.692276"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOG_OUT}</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-10-21T18:00:54.132134" elapsed="0.041681"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-10-21T18:00:54.179504" level="INFO">Clicking element 'xpath=//a[normalize-space()='Log out']'.</msg>
+<arg>${LOG_OUT}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-10-21T18:00:54.174763" elapsed="0.620076"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-10-21T18:00:54.795298" elapsed="0.021506"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-10-21T18:00:54.828472" level="INFO">Current page contains element 'xpath=//button[@id='submit']'.</msg>
+<arg>${SUBMIT}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-10-21T18:00:54.817426" elapsed="0.011478"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>PASS: Login and logout completed successfully</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-10-21T18:00:54.829476" elapsed="0.001024"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-10-21T18:00:54.830995" elapsed="2.261537"/>
+</kw>
+<doc>Verify that user can logout from the application</doc>
+<status status="PASS" start="2026-10-21T18:00:46.848005" elapsed="10.245036"/>
+</kw>
+<status status="PASS" start="2026-10-21T18:00:46.846488" elapsed="10.246992"/>
+</test>
+<status status="PASS" start="2026-10-21T18:00:46.354928" elapsed="10.740215"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Testcases logout" id="s1" pass="1" fail="0" skip="0">Testcases logout</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
